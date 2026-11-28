@@ -1,31 +1,24 @@
 # Angular E-Commerce
 
-An online store front end built with Angular 20. It talks to the Route Academy e-commerce REST API and supports English and Arabic.
+An online store I built with Angular. It uses the Route Academy e-commerce API for products, cart and orders.
 
-## Features
+## What you can do
 
-- Register, login and forgot password flow
-- Route guards: logged-in users see the store, guests see the auth pages
-- Home page with main slider, popular categories and popular products
-- Products, categories and brands pages
-- Product details page
-- Cart and wishlist
-- Checkout and all orders page
-- Search and pagination
-- English and Arabic interface (ngx-translate)
-- Server side rendering for product details and checkout
-- HTTP interceptors for headers, errors and a loading spinner
-- Toast messages and responsive layout
+- Register, log in, and reset your password
+- Browse products, categories and brands
+- Open a product to see its details
+- Add products to the cart or the wishlist
+- Checkout and see your past orders
+- Search and use pagination
+- Switch the site between English and Arabic
 
-## Tech Stack
+Pages are protected with route guards, so you need to log in to see the store.
 
-- Angular 20 (standalone components, lazy loaded routes)
-- TypeScript, RxJS
-- Tailwind CSS and Flowbite
-- ngx-translate, ngx-toastr, ngx-spinner, ngx-pagination, ngx-owl-carousel-o
-- Angular SSR with Express
+## Built with
 
-## Getting Started
+Angular 20, TypeScript, RxJS, Tailwind CSS and Flowbite. I also used ngx-translate for the languages, ngx-toastr for messages and ngx-spinner for loading. The product details and checkout pages use server side rendering.
+
+## Run it on your machine
 
 ```bash
 git clone https://github.com/IbrahimS369/Angular-Ecommerce.git
@@ -34,24 +27,14 @@ npm install
 ng serve
 ```
 
-Open http://localhost:4200
-
-Build and run the SSR server:
-
-```bash
-ng build
-npm run serve:ssr:E-commerce
-```
+Then open http://localhost:4200
 
 ## API
 
-Data comes from https://ecommerce.routemisr.com/api/v1/
+https://ecommerce.routemisr.com/api/v1/
 
-## Structure
+## Folders
 
-```
-src/app/
-  core/       auth, guards, interceptors, layouts, services
-  features/   home, products, categories, brands, cart, wishlist, checkout, orders
-  shared/     navbar, footer, card, input, pipes
-```
+- `core`: auth, guards, interceptors, layouts and services
+- `features`: home, products, categories, brands, cart, wishlist, checkout and orders
+- `shared`: navbar, footer, product card and pipes
