@@ -1,59 +1,57 @@
-# ECommerce
+# Angular E-Commerce
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.0.5.
+An online store front end built with Angular 20. It talks to the Route Academy e-commerce REST API and supports English and Arabic.
 
-## Development server
+## Features
 
-To start a local development server, run:
+- Register, login and forgot password flow
+- Route guards: logged-in users see the store, guests see the auth pages
+- Home page with main slider, popular categories and popular products
+- Products, categories and brands pages
+- Product details page
+- Cart and wishlist
+- Checkout and all orders page
+- Search and pagination
+- English and Arabic interface (ngx-translate)
+- Server side rendering for product details and checkout
+- HTTP interceptors for headers, errors and a loading spinner
+- Toast messages and responsive layout
+
+## Tech Stack
+
+- Angular 20 (standalone components, lazy loaded routes)
+- TypeScript, RxJS
+- Tailwind CSS and Flowbite
+- ngx-translate, ngx-toastr, ngx-spinner, ngx-pagination, ngx-owl-carousel-o
+- Angular SSR with Express
+
+## Getting Started
 
 ```bash
+git clone https://github.com/IbrahimS369/Angular-Ecommerce.git
+cd Angular-Ecommerce
+npm install
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Open http://localhost:4200
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+Build and run the SSR server:
 
 ```bash
 ng build
+npm run serve:ssr:E-commerce
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## API
 
-## Running unit tests
+Data comes from https://ecommerce.routemisr.com/api/v1/
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+## Structure
 
-```bash
-ng test
 ```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
+src/app/
+  core/       auth, guards, interceptors, layouts, services
+  features/   home, products, categories, brands, cart, wishlist, checkout, orders
+  shared/     navbar, footer, card, input, pipes
 ```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
